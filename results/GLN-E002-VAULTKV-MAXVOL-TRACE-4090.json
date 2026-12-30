@@ -1,0 +1,176 @@
+{
+  "run_id": "GLN-E002-VAULTKV-MAXVOL-TRACE-4090",
+  "model": "Qwen/Qwen3-4B",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "trace_gate_32k": {
+    "n_tokens": 32768,
+    "n_chunks": 16,
+    "n_layers_tested": 6,
+    "exact_ms": 171.66,
+    "eps_sweep": {
+      "0.1": {
+        "ms": 245.08,
+        "speedup": 0.7,
+        "solve_skip_pct": 0.0,
+        "refreshes": "768/768",
+        "mean_z_err": 0.0,
+        "max_z_err": 0.0,
+        "score_cos": 1.0,
+        "top512_overlap_pct": 100.0
+      },
+      "0.25": {
+        "ms": 225.99,
+        "speedup": 0.76,
+        "solve_skip_pct": 0.0,
+        "refreshes": "768/768",
+        "mean_z_err": 0.0,
+        "max_z_err": 0.0,
+        "score_cos": 1.0,
+        "top512_overlap_pct": 100.0
+      },
+      "0.5": {
+        "ms": 225.79,
+        "speedup": 0.76,
+        "solve_skip_pct": 0.1,
+        "refreshes": "767/768",
+        "mean_z_err": 0.0,
+        "max_z_err": 0.0,
+        "score_cos": 1.0,
+        "top512_overlap_pct": 100.0
+      },
+      "1.0": {
+        "ms": 207.2,
+        "speedup": 0.83,
+        "solve_skip_pct": 7.6,
+        "refreshes": "710/768",
+        "mean_z_err": 0.01011,
+        "max_z_err": 0.328,
+        "score_cos": 0.999526,
+        "top512_overlap_pct": 97.66
+      }
+    }
+  },
+  "wt2_14k_to_512": {
+    "plain_rls": {
+      "ppl": 11.6585,
+      "nll": 2.45603,
+      "compact_ms": 44.0
+    },
+    "maxvol_pivots": {
+      "ppl": 11.538,
+      "nll": 2.44565,
+      "compact_ms": 122.9
+    },
+    "maxvol_bounded_fold": {
+      "ppl": 11.5256,
+      "nll": 2.44457,
+      "compact_ms": 73.9
+    },
+    "gibbs_mass_bias": {
+      "ppl": 14.3246,
+      "nll": 2.66198,
+      "compact_ms": 77.4
+    },
+    "gibbs_mass_bias_0.5": {
+      "ppl": 11.9201,
+      "nll": 2.47823,
+      "compact_ms": 77.7
+    }
+  },
+  "riemann_14k_to_512": {
+    "plain_rls": {
+      "ppl": 14.082,
+      "nll": 2.64489,
+      "compact_ms": 55.5
+    },
+    "maxvol_pivots": {
+      "ppl": 14.234,
+      "nll": 2.65563,
+      "compact_ms": 141.7
+    },
+    "maxvol_bounded_fold": {
+      "ppl": 13.7882,
+      "nll": 2.62381,
+      "compact_ms": 93.0
+    },
+    "gibbs_mass_bias": {
+      "ppl": 20.605,
+      "nll": 3.02553,
+      "compact_ms": 109.7
+    },
+    "gibbs_mass_bias_0.5": {
+      "ppl": 14.7878,
+      "nll": 2.6938,
+      "compact_ms": 107.8
+    }
+  },
+  "hotpot_12k_to_512": {
+    "plain_rls": {
+      "score": 3,
+      "total": 15,
+      "pct": 20.0
+    },
+    "maxvol_pivots": {
+      "score": 2,
+      "total": 15,
+      "pct": 13.3
+    },
+    "maxvol_bounded_fold": {
+      "score": 1,
+      "total": 15,
+      "pct": 6.7
+    },
+    "gibbs_mass_bias": {
+      "score": 2,
+      "total": 15,
+      "pct": 13.3
+    },
+    "gibbs_mass_bias_0.5": {
+      "score": 4,
+      "total": 15,
+      "pct": 26.7
+    }
+  },
+  "niah_seam_16k_to_512": {
+    "plain_rls": {
+      "hits": [
+        0,
+        1,
+        1
+      ],
+      "score": "2/3"
+    },
+    "maxvol_pivots": {
+      "hits": [
+        0,
+        1,
+        0
+      ],
+      "score": "1/3"
+    },
+    "maxvol_bounded_fold": {
+      "hits": [
+        0,
+        1,
+        0
+      ],
+      "score": "1/3"
+    },
+    "gibbs_mass_bias": {
+      "hits": [
+        1,
+        0,
+        0
+      ],
+      "score": "1/3"
+    },
+    "gibbs_mass_bias_0.5": {
+      "hits": [
+        1,
+        1,
+        1
+      ],
+      "score": "3/3"
+    }
+  }
+}

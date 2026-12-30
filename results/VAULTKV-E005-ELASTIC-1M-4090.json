@@ -1,0 +1,183 @@
+{
+  "run_id": "VAULTKV-E005-ELASTIC-1M-4090",
+  "model": "Qwen/Qwen3-4B",
+  "native_max_pos": 40960,
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 4090",
+    "total_gib": 23.988,
+    "cc": "8.9"
+  },
+  "status": "complete",
+  "scales": {
+    "ctx_131072": {
+      "full_kv_cache_only_gib": 18.0,
+      "vaultkv_salience_elastic": {
+        "speed": {
+          "prefill_s": 27.36,
+          "prefill_tok_s": 4791.5,
+          "decode_tok_s": 11.9,
+          "peak_gib": 10.11,
+          "final_elastic_budget": 2623,
+          "final_local_window": 1024,
+          "final_kv_pct": 2.001,
+          "kv_compression_x": 50.0,
+          "restamp_count": 3,
+          "final_rope_pos": 32791
+        },
+        "niah_brk": "3/3",
+        "niah_brk_depths": [
+          1,
+          1,
+          1
+        ],
+        "niah_seam": "3/3",
+        "niah_seam_depths": [
+          1,
+          1,
+          1
+        ]
+      },
+      "vaultkv_unified_elastic": {
+        "speed": {
+          "prefill_s": 28.83,
+          "prefill_tok_s": 4546.0,
+          "decode_tok_s": 6.7,
+          "peak_gib": 11.5,
+          "final_elastic_budget": 2623,
+          "final_local_window": 1024,
+          "final_kv_pct": 2.001,
+          "kv_compression_x": 50.0,
+          "restamp_count": 3,
+          "final_rope_pos": 32791
+        },
+        "niah_brk": "3/3",
+        "niah_brk_depths": [
+          1,
+          1,
+          1
+        ],
+        "niah_seam": "3/3",
+        "niah_seam_depths": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "ctx_262144": {
+      "full_kv_cache_only_gib": 36.0,
+      "vaultkv_salience_elastic": {
+        "speed": {
+          "prefill_s": 51.1,
+          "prefill_tok_s": 5130.2,
+          "decode_tok_s": 9.6,
+          "peak_gib": 11.21,
+          "final_elastic_budget": 5245,
+          "final_local_window": 1024,
+          "final_kv_pct": 2.001,
+          "kv_compression_x": 50.0,
+          "restamp_count": 8,
+          "final_rope_pos": 13335
+        },
+        "niah_brk": "3/3",
+        "niah_brk_depths": [
+          1,
+          1,
+          1
+        ],
+        "niah_seam": "3/3",
+        "niah_seam_depths": [
+          1,
+          1,
+          1
+        ]
+      },
+      "vaultkv_unified_elastic": {
+        "speed": {
+          "prefill_s": 104.15,
+          "prefill_tok_s": 2516.9,
+          "decode_tok_s": 2.2,
+          "peak_gib": 13.46,
+          "final_elastic_budget": 5245,
+          "final_local_window": 1024,
+          "final_kv_pct": 2.001,
+          "kv_compression_x": 50.0,
+          "restamp_count": 8,
+          "final_rope_pos": 13335
+        },
+        "niah_brk": "3/3",
+        "niah_brk_depths": [
+          1,
+          1,
+          1
+        ],
+        "niah_seam": "3/3",
+        "niah_seam_depths": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "ctx_524288": {
+      "full_kv_cache_only_gib": 72.0,
+      "vaultkv_salience_elastic": {
+        "speed": {
+          "prefill_s": 136.49,
+          "prefill_tok_s": 3841.2,
+          "decode_tok_s": 8.0,
+          "peak_gib": 13.6,
+          "final_elastic_budget": 10488,
+          "final_local_window": 1024,
+          "final_kv_pct": 2.0,
+          "kv_compression_x": 50.0,
+          "restamp_count": 18,
+          "final_rope_pos": 18577
+        },
+        "niah_brk": "3/3",
+        "niah_brk_depths": [
+          1,
+          1,
+          1
+        ],
+        "niah_seam": "3/3",
+        "niah_seam_depths": [
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    "ctx_1000000": {
+      "full_kv_cache_only_gib": 137.33,
+      "vaultkv_salience_elastic": {
+        "speed": {
+          "prefill_s": 201.0,
+          "prefill_tok_s": 4975.2,
+          "decode_tok_s": 6.3,
+          "peak_gib": 16.02,
+          "final_elastic_budget": 16384,
+          "final_local_window": 1024,
+          "final_kv_pct": 1.638,
+          "kv_compression_x": 61.0,
+          "restamp_count": 42,
+          "final_rope_pos": 27263
+        },
+        "niah_brk": "3/3",
+        "niah_brk_depths": [
+          1,
+          1,
+          1
+        ],
+        "niah_seam": "3/3",
+        "niah_seam_depths": [
+          1,
+          1,
+          1
+        ]
+      }
+    }
+  },
+  "short_ctx_parity": 0.0,
+  "elapsed_s": 2772.6
+}

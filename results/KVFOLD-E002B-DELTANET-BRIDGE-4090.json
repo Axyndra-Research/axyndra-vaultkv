@@ -1,0 +1,287 @@
+{
+  "run_id": "KVFOLD-E002B-DELTANET-BRIDGE-4090",
+  "model": "Qwen/Qwen3-4B",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 4090",
+    "total_gib": 23.988,
+    "cc": "8.9"
+  },
+  "gdn_wy_exactness": {
+    "fwd_max_diff": 2.980232238769531e-07,
+    "bwd_max_diff": 3.814697265625e-06
+  },
+  "mem_bridge_params": 8205120,
+  "mem_bridge_bf16_mb": 15.65,
+  "train_meta": {
+    "train_history": [
+      {
+        "epoch": 1,
+        "train_mean_ratio": 0.8373,
+        "val_mean_ratio": 0.7885,
+        "val_best5_layers": [
+          [
+            6,
+            0.4121
+          ],
+          [
+            5,
+            0.488
+          ],
+          [
+            4,
+            0.4904
+          ],
+          [
+            3,
+            0.6007
+          ],
+          [
+            2,
+            0.6267
+          ]
+        ],
+        "val_per_layer": [
+          0.6576,
+          0.6695,
+          0.6267,
+          0.6007,
+          0.4904,
+          0.488,
+          0.4121,
+          0.7953,
+          0.7008,
+          0.7781,
+          0.7362,
+          0.8191,
+          0.7894,
+          0.843,
+          0.738,
+          0.7204,
+          0.7594,
+          0.7808,
+          0.8525,
+          0.8546,
+          0.8109,
+          0.8311,
+          0.8229,
+          0.902,
+          0.9252,
+          0.8904,
+          0.874,
+          0.7731,
+          0.8906,
+          0.936,
+          1.1468,
+          0.9518,
+          0.9146,
+          0.9133,
+          0.8025,
+          0.8899
+        ],
+        "elapsed_s": 625.1
+      },
+      {
+        "epoch": 2,
+        "train_mean_ratio": 0.742,
+        "val_mean_ratio": 0.7298,
+        "val_best5_layers": [
+          [
+            6,
+            0.3855
+          ],
+          [
+            5,
+            0.4167
+          ],
+          [
+            4,
+            0.4423
+          ],
+          [
+            3,
+            0.5542
+          ],
+          [
+            2,
+            0.57
+          ]
+        ],
+        "val_per_layer": [
+          0.6064,
+          0.6009,
+          0.57,
+          0.5542,
+          0.4423,
+          0.4167,
+          0.3855,
+          0.7473,
+          0.6493,
+          0.7176,
+          0.6367,
+          0.7683,
+          0.7039,
+          0.7978,
+          0.6953,
+          0.665,
+          0.7055,
+          0.6786,
+          0.7834,
+          0.8164,
+          0.7648,
+          0.7847,
+          0.7664,
+          0.8649,
+          0.8681,
+          0.871,
+          0.8385,
+          0.6993,
+          0.8621,
+          0.9166,
+          0.8811,
+          0.9335,
+          0.8674,
+          0.8668,
+          0.7304,
+          0.8161
+        ],
+        "elapsed_s": 511.2
+      },
+      {
+        "epoch": 3,
+        "train_mean_ratio": 0.6817,
+        "val_mean_ratio": 0.7026,
+        "val_best5_layers": [
+          [
+            6,
+            0.3317
+          ],
+          [
+            5,
+            0.3744
+          ],
+          [
+            4,
+            0.3835
+          ],
+          [
+            3,
+            0.5287
+          ],
+          [
+            2,
+            0.5492
+          ]
+        ],
+        "val_per_layer": [
+          0.5744,
+          0.5829,
+          0.5492,
+          0.5287,
+          0.3835,
+          0.3744,
+          0.3317,
+          0.7319,
+          0.6292,
+          0.7015,
+          0.607,
+          0.7362,
+          0.6685,
+          0.7818,
+          0.6393,
+          0.6404,
+          0.6772,
+          0.673,
+          0.7475,
+          0.7839,
+          0.7443,
+          0.7682,
+          0.7436,
+          0.8514,
+          0.8544,
+          0.8307,
+          0.819,
+          0.6714,
+          0.8415,
+          0.9065,
+          0.8507,
+          0.917,
+          0.8364,
+          0.8452,
+          0.6963,
+          0.7758
+        ],
+        "elapsed_s": 307.1
+      }
+    ],
+    "train_elapsed_s": 1443.5
+  },
+  "short_ctx_parity": {
+    "kvfold_rls_mbridge_prefill": 0.0,
+    "kvfold_rls_mbridge_decode16": 0.0,
+    "kvfold_salience_mbridge_prefill": 0.0,
+    "kvfold_salience_mbridge_decode16": 0.0
+  },
+  "eval_16k": {
+    "kvfold_rls_mbridge_b819": {
+      "budget": 819,
+      "wt2_16k_cont_ppl": 11.711,
+      "niah_bracket_hits": 13,
+      "niah_bracket_acc": 0.8667,
+      "niah_seamless_hits": 1,
+      "niah_seamless_acc": 0.0667,
+      "elapsed_s": 899.8
+    },
+    "kvfold_rls_mbridge_b1638": {
+      "budget": 1638,
+      "wt2_16k_cont_ppl": 11.343,
+      "niah_bracket_hits": 15,
+      "niah_bracket_acc": 1.0,
+      "niah_seamless_hits": 3,
+      "niah_seamless_acc": 0.2,
+      "elapsed_s": 887.6
+    },
+    "kvfold_salience_mbridge_b819": {
+      "budget": 819,
+      "wt2_16k_cont_ppl": 11.778,
+      "niah_bracket_hits": 15,
+      "niah_bracket_acc": 1.0,
+      "niah_seamless_hits": 15,
+      "niah_seamless_acc": 1.0,
+      "elapsed_s": 612.5
+    },
+    "kvfold_salience_mbridge_b1638": {
+      "budget": 1638,
+      "wt2_16k_cont_ppl": 11.62,
+      "niah_bracket_hits": 15,
+      "niah_bracket_acc": 1.0,
+      "niah_seamless_hits": 15,
+      "niah_seamless_acc": 1.0,
+      "elapsed_s": 681.7
+    }
+  },
+  "hotpotqa_12k": {
+    "kvfold_rls_mbridge_b1228": {
+      "hits": 7,
+      "total": 25,
+      "acc": 0.28,
+      "elapsed_s": 477.5
+    },
+    "kvfold_salience_mbridge_b1228": {
+      "hits": 5,
+      "total": 25,
+      "acc": 0.2,
+      "elapsed_s": 539.2
+    }
+  },
+  "compact_survival_512": {
+    "hits": 30,
+    "total": 30,
+    "acc": 1.0,
+    "by_fact": {
+      "ALPHA": 10,
+      "BRAVO": 10,
+      "CHARLIE": 10
+    }
+  },
+  "elapsed_s": 5807.2
+}

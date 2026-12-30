@@ -1,0 +1,249 @@
+{
+  "run_id": "KVFOLD-E003B-AUDIT-SCALE-TRANSFER-4090",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 4090",
+    "total_gib": 23.988,
+    "cc": "8.9"
+  },
+  "status": "complete",
+  "test_a_confound_audit": {
+    "wt2_m_swap": {
+      "E002B_zeroCE_b819": {
+        "same_doc_ppl": 11.733,
+        "wrong_doc_ppl": 11.903,
+        "zero_M_ppl": 12.341,
+        "causal_memory_gain_ppl": 0.17
+      },
+      "E002B_zeroCE_b1638": {
+        "same_doc_ppl": 11.334,
+        "wrong_doc_ppl": 11.695,
+        "zero_M_ppl": 12.045,
+        "causal_memory_gain_ppl": 0.361
+      },
+      "E003A_e2eKLCE_b819": {
+        "same_doc_ppl": 10.453,
+        "wrong_doc_ppl": 10.524,
+        "zero_M_ppl": 11.606,
+        "causal_memory_gain_ppl": 0.071
+      },
+      "E003A_e2eKLCE_b1638": {
+        "same_doc_ppl": 10.118,
+        "wrong_doc_ppl": 10.268,
+        "zero_M_ppl": 11.301,
+        "causal_memory_gain_ppl": 0.15
+      }
+    },
+    "ood_riemann_16k_ppl": {
+      "full_kv": 5.971,
+      "streaming_b819": 9.293,
+      "h2o_b819": 10.455,
+      "snapkv_b819": 11.016,
+      "kvfold_rls_b819": 10.028,
+      "rls_E002B_0CE_b819": 9.959,
+      "rls_E003A_e2e_b819": 9.77,
+      "unified_E003A_b819": 10.629,
+      "streaming_b1638": 7.873,
+      "h2o_b1638": 8.332,
+      "kvfold_rls_b1638": 8.183,
+      "rls_E002B_0CE_b1638": 8.02,
+      "rls_E003A_e2e_b1638": 7.941,
+      "unified_E003A_b1638": 8.637
+    }
+  },
+  "test_b_32k_40k_scaling": {
+    "mbridge_used": "E003A_e2e",
+    "ctx_32768": {
+      "full_kv": {
+        "oom": false,
+        "brk": "5/5",
+        "seam": "5/5",
+        "peak_gib": 15.13,
+        "sec_per_prompt": 365.7
+      },
+      "streaming_1024": {
+        "oom": false,
+        "brk": "0/5",
+        "seam": "0/5",
+        "peak_gib": 13.18,
+        "sec_per_prompt": 5.09
+      },
+      "h2o_1024": {
+        "oom": false,
+        "brk": "0/5",
+        "seam": "0/5",
+        "peak_gib": 9.27,
+        "sec_per_prompt": 7.21
+      },
+      "kvfold_rls_1024": {
+        "oom": false,
+        "brk": "3/5",
+        "seam": "0/5",
+        "peak_gib": 9.15,
+        "sec_per_prompt": 8.3
+      },
+      "unified_1024": {
+        "oom": false,
+        "brk": "5/5",
+        "seam": "5/5",
+        "peak_gib": 9.44,
+        "sec_per_prompt": 13.89
+      }
+    },
+    "ctx_40000": {
+      "full_kv_native": {
+        "oom": false,
+        "brk": "5/5",
+        "seam": "5/5",
+        "peak_gib": 15.57,
+        "sec_per_prompt": 11.24
+      },
+      "streaming_1024": {
+        "oom": false,
+        "brk": "0/5",
+        "seam": "0/5",
+        "peak_gib": 8.11,
+        "sec_per_prompt": 5.93
+      },
+      "h2o_1024": {
+        "oom": false,
+        "brk": "0/5",
+        "seam": "0/5",
+        "peak_gib": 8.25,
+        "sec_per_prompt": 8.5
+      },
+      "kvfold_rls_1024": {
+        "oom": false,
+        "brk": "1/5",
+        "seam": "0/5",
+        "peak_gib": 8.12,
+        "sec_per_prompt": 10.28
+      },
+      "unified_1024": {
+        "oom": false,
+        "brk": "5/5",
+        "seam": "5/5",
+        "peak_gib": 8.41,
+        "sec_per_prompt": 16.89
+      }
+    },
+    "compact_32k_to_512": {
+      "h2o_restamp_512": {
+        "hits": 0,
+        "total": 15,
+        "acc": 0.0
+      },
+      "kvfold_rls_512": {
+        "hits": 9,
+        "total": 15,
+        "acc": 0.6
+      },
+      "unified_512": {
+        "hits": 15,
+        "total": 15,
+        "acc": 1.0
+      }
+    }
+  },
+  "test_c_gemma4_transfer": {
+    "model": "google/gemma-4-E2B-it",
+    "total_layers": 35,
+    "all_owned_layers": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "global_owned_layers": [
+      4,
+      9,
+      14
+    ],
+    "global_hkv": 1,
+    "global_head_dim": 512,
+    "k_eq_v": false,
+    "rls_layers_used": "all_15_owned_scale_invariant_lam",
+    "rls_state_mib_bf16": 3.0,
+    "ablation_3global_only_lam002": {
+      "rls_state_mib_bf16": 1.5,
+      "compact_12k_to_512_kvfold_rls_512": {
+        "hits": 1,
+        "total": 15,
+        "acc": 0.0667
+      },
+      "niah_16k_5pct_kvfold_rls_b819": {
+        "hits": 6,
+        "total": 10,
+        "acc": 0.6
+      },
+      "note": "Initial 3-global-head-only (Hkv=1, d=512, unscaled lam=0.02) ablation before adding all-15-owned-layer consensus & scale-invariant lam=2.5/d."
+    },
+    "short_ctx_prefill_max_diff": 0.0,
+    "compact_12k_to_512": {
+      "full_kv_oracle": {
+        "hits": 11,
+        "total": 15,
+        "acc": 0.7333
+      },
+      "streaming_reset": {
+        "hits": 0,
+        "total": 15,
+        "acc": 0.0
+      },
+      "h2o_restamp_512": {
+        "hits": 0,
+        "total": 15,
+        "acc": 0.0
+      },
+      "snapkv_restamp_512": {
+        "hits": 0,
+        "total": 15,
+        "acc": 0.0
+      },
+      "kvfold_rls_512": {
+        "hits": 11,
+        "total": 15,
+        "acc": 0.7333
+      }
+    },
+    "niah_16k_5pct": {
+      "full_kv_native": {
+        "hits": 10,
+        "total": 10,
+        "acc": 1.0
+      },
+      "streaming_b819": {
+        "hits": 0,
+        "total": 10,
+        "acc": 0.0
+      },
+      "h2o_b819": {
+        "hits": 0,
+        "total": 10,
+        "acc": 0.0
+      },
+      "snapkv_b819": {
+        "hits": 0,
+        "total": 10,
+        "acc": 0.0
+      },
+      "kvfold_rls_b819": {
+        "hits": 8,
+        "total": 10,
+        "acc": 0.8
+      }
+    },
+    "elapsed_s": 205.1
+  },
+  "elapsed_s": 471.4
+}

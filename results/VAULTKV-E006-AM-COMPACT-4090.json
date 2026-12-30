@@ -1,0 +1,396 @@
+{
+  "run_id": "VAULTKV-E006-AM-COMPACT-4090",
+  "model": "Qwen/Qwen3-4B",
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 4090",
+    "total_gib": 23.988,
+    "cc": "8.9"
+  },
+  "short_ctx_parity": 0.0,
+  "part1_direct_16k_to_512": {
+    "plain_compact": {
+      "wt2_16k_to_512": {
+        "ppl": 12.4419,
+        "nll": 2.52107,
+        "mean_compact_ms": 14.7
+      },
+      "riemann_16k_to_512": {
+        "ppl": 13.0953,
+        "nll": 2.57226,
+        "mean_compact_ms": 10.0
+      },
+      "hotpot_12k_to_512": {
+        "hits": 6,
+        "total": 25,
+        "pct": 24.0,
+        "mean_compact_ms": 12.0
+      }
+    },
+    "am_cv_orig_lam0.01": {
+      "wt2_16k_to_512": {
+        "ppl": 12.8798,
+        "nll": 2.55566,
+        "mean_compact_ms": 638.8
+      },
+      "riemann_16k_to_512": {
+        "ppl": 13.9961,
+        "nll": 2.63878,
+        "mean_compact_ms": 628.8
+      },
+      "hotpot_12k_to_512": {
+        "hits": 4,
+        "total": 25,
+        "pct": 16.0,
+        "mean_compact_ms": 572.5
+      }
+    },
+    "am_cv_orig_lam0.1": {
+      "wt2_16k_to_512": {
+        "ppl": 12.803,
+        "nll": 2.54968,
+        "mean_compact_ms": 628.7
+      },
+      "riemann_16k_to_512": {
+        "ppl": 13.1952,
+        "nll": 2.57985,
+        "mean_compact_ms": 641.9
+      },
+      "hotpot_12k_to_512": {
+        "hits": 2,
+        "total": 25,
+        "pct": 8.0,
+        "mean_compact_ms": 576.3
+      }
+    },
+    "am_cv_orig_lam1.0": {
+      "wt2_16k_to_512": {
+        "ppl": 12.8271,
+        "nll": 2.55156,
+        "mean_compact_ms": 639.1
+      },
+      "riemann_16k_to_512": {
+        "ppl": 13.3075,
+        "nll": 2.58833,
+        "mean_compact_ms": 633.7
+      },
+      "hotpot_12k_to_512": {
+        "hits": 3,
+        "total": 25,
+        "pct": 12.0,
+        "mean_compact_ms": 578.2
+      }
+    },
+    "am_cv_restamp_lam0.1": {
+      "wt2_16k_to_512": {
+        "ppl": 13.9272,
+        "nll": 2.63384,
+        "mean_compact_ms": 632.1
+      },
+      "riemann_16k_to_512": {
+        "ppl": 13.8386,
+        "nll": 2.62746,
+        "mean_compact_ms": 629.0
+      },
+      "hotpot_12k_to_512": {
+        "hits": 3,
+        "total": 25,
+        "pct": 12.0,
+        "mean_compact_ms": 579.6
+      }
+    },
+    "am_beta_cv_lam0.1": {
+      "wt2_16k_to_512": {
+        "ppl": 13.8933,
+        "nll": 2.6314,
+        "mean_compact_ms": 660.3
+      },
+      "riemann_16k_to_512": {
+        "ppl": 16.0344,
+        "nll": 2.77474,
+        "mean_compact_ms": 675.7
+      },
+      "hotpot_12k_to_512": {
+        "hits": 4,
+        "total": 25,
+        "pct": 16.0,
+        "mean_compact_ms": 607.7
+      }
+    },
+    "am_beta_restamp_0.1": {
+      "wt2_16k_to_512": {
+        "ppl": 13.332,
+        "nll": 2.59017,
+        "mean_compact_ms": 669.2
+      },
+      "riemann_16k_to_512": {
+        "ppl": 14.7079,
+        "nll": 2.68838,
+        "mean_compact_ms": 669.5
+      },
+      "hotpot_12k_to_512": {
+        "hits": 5,
+        "total": 25,
+        "pct": 20.0,
+        "mean_compact_ms": 608.0
+      }
+    }
+  },
+  "part2_multicycle_endurance": {
+    "4x16k_brk": {
+      "salience_plain_b1024": {
+        "cumulative": "28/30 (93.3%)",
+        "cumulative_acc": 0.9333,
+        "final_cycle": "10/12 (83.3%)",
+        "turn1_traj": [
+          "3/3",
+          "3/3",
+          "3/3",
+          "3/3"
+        ],
+        "mean_compact_ms": 11.3,
+        "ppl_by_cycle": [
+          16.313,
+          16.38,
+          16.517,
+          16.011
+        ]
+      },
+      "salience_am_b1024": {
+        "cumulative": "28/30 (93.3%)",
+        "cumulative_acc": 0.9333,
+        "final_cycle": "10/12 (83.3%)",
+        "turn1_traj": [
+          "3/3",
+          "3/3",
+          "3/3",
+          "3/3"
+        ],
+        "mean_compact_ms": 304.0,
+        "ppl_by_cycle": [
+          16.62,
+          16.283,
+          17.369,
+          18.189
+        ]
+      },
+      "unified_plain_b1024": {
+        "cumulative": "27/30 (90.0%)",
+        "cumulative_acc": 0.9,
+        "final_cycle": "9/12 (75.0%)",
+        "turn1_traj": [
+          "3/3",
+          "3/3",
+          "3/3",
+          "3/3"
+        ],
+        "mean_compact_ms": 72.5,
+        "ppl_by_cycle": [
+          16.323,
+          16.105,
+          16.161,
+          15.835
+        ]
+      },
+      "unified_am_b1024": {
+        "cumulative": "27/30 (90.0%)",
+        "cumulative_acc": 0.9,
+        "final_cycle": "10/12 (83.3%)",
+        "turn1_traj": [
+          "3/3",
+          "3/3",
+          "3/3",
+          "3/3"
+        ],
+        "mean_compact_ms": 366.0,
+        "ppl_by_cycle": [
+          16.906,
+          16.598,
+          16.936,
+          17.305
+        ]
+      }
+    },
+    "4x16k_seam": {
+      "salience_plain_b1024": {
+        "cumulative": "12/30 (40.0%)",
+        "cumulative_acc": 0.4,
+        "final_cycle": "3/12 (25.0%)",
+        "turn1_traj": [
+          "3/3",
+          "3/3",
+          "3/3",
+          "3/3"
+        ],
+        "mean_compact_ms": 9.9,
+        "ppl_by_cycle": [
+          15.999,
+          15.524,
+          15.752,
+          16.102
+        ]
+      },
+      "salience_am_b1024": {
+        "cumulative": "13/30 (43.3%)",
+        "cumulative_acc": 0.4333,
+        "final_cycle": "3/12 (25.0%)",
+        "turn1_traj": [
+          "3/3",
+          "3/3",
+          "3/3",
+          "3/3"
+        ],
+        "mean_compact_ms": 299.6,
+        "ppl_by_cycle": [
+          17.123,
+          17.616,
+          18.974,
+          20.345
+        ]
+      },
+      "unified_plain_b1024": {
+        "cumulative": "13/30 (43.3%)",
+        "cumulative_acc": 0.4333,
+        "final_cycle": "3/12 (25.0%)",
+        "turn1_traj": [
+          "3/3",
+          "3/3",
+          "3/3",
+          "3/3"
+        ],
+        "mean_compact_ms": 70.0,
+        "ppl_by_cycle": [
+          16.483,
+          15.762,
+          15.91,
+          16.168
+        ]
+      },
+      "unified_am_b1024": {
+        "cumulative": "11/30 (36.7%)",
+        "cumulative_acc": 0.3667,
+        "final_cycle": "3/12 (25.0%)",
+        "turn1_traj": [
+          "3/3",
+          "2/3",
+          "2/3",
+          "3/3"
+        ],
+        "mean_compact_ms": 377.2,
+        "ppl_by_cycle": [
+          17.18,
+          16.775,
+          17.834,
+          19.123
+        ]
+      }
+    },
+    "8x16k_seam": {
+      "salience_plain_b1024": {
+        "cumulative": "21/72 (29.2%)",
+        "cumulative_acc": 0.2917,
+        "final_cycle": "3/16 (18.8%)",
+        "turn1_traj": [
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2"
+        ],
+        "mean_compact_ms": 12.0,
+        "ppl_by_cycle": [
+          15.735,
+          15.866,
+          15.584,
+          16.15,
+          15.929,
+          15.914,
+          16.064,
+          16.144
+        ]
+      },
+      "salience_am_b1024": {
+        "cumulative": "16/72 (22.2%)",
+        "cumulative_acc": 0.2222,
+        "final_cycle": "2/16 (12.5%)",
+        "turn1_traj": [
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2"
+        ],
+        "mean_compact_ms": 309.1,
+        "ppl_by_cycle": [
+          16.752,
+          17.555,
+          17.984,
+          20.059,
+          20.562,
+          19.569,
+          20.045,
+          21.581
+        ]
+      },
+      "unified_plain_b1024": {
+        "cumulative": "22/72 (30.6%)",
+        "cumulative_acc": 0.3056,
+        "final_cycle": "3/16 (18.8%)",
+        "turn1_traj": [
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2"
+        ],
+        "mean_compact_ms": 69.4,
+        "ppl_by_cycle": [
+          16.269,
+          15.812,
+          15.752,
+          16.004,
+          15.436,
+          15.509,
+          15.649,
+          15.769
+        ]
+      },
+      "unified_am_b1024": {
+        "cumulative": "16/72 (22.2%)",
+        "cumulative_acc": 0.2222,
+        "final_cycle": "2/16 (12.5%)",
+        "turn1_traj": [
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2",
+          "2/2"
+        ],
+        "mean_compact_ms": 381.2,
+        "ppl_by_cycle": [
+          17.272,
+          17.737,
+          18.161,
+          19.321,
+          19.346,
+          21.038,
+          20.923,
+          21.878
+        ]
+      }
+    }
+  },
+  "best_am_arm": "am_cv_orig_lam0.1",
+  "elapsed_s": 1804.7
+}

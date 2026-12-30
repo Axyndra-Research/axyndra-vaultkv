@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+.DS_Store
+Thumbs.db
+
+# Ignore older superseded training checkpoints; keep recommended E003C pure-KL checkpoints (`kvfold_e003c_*.pt`)
+checkpoints/kvfold_e002*.pt
+checkpoints/kvfold_e003a*.pt
